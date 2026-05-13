@@ -344,6 +344,33 @@ a {
   margin: 14px 0 0;
 }
 
+.project-details {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0 0;
+  padding: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.55;
+  list-style: none;
+}
+
+.project-details li {
+  position: relative;
+  padding-left: 20px;
+}
+
+.project-details li::before {
+  position: absolute;
+  top: 0.68em;
+  left: 0;
+  width: 7px;
+  height: 7px;
+  content: "";
+  background: var(--rust);
+  border-radius: 50%;
+}
+
 .text-link {
   width: fit-content;
   margin-top: auto;
