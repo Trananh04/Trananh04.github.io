@@ -1,70 +1,75 @@
 # Trananh04.github.io
 
-Portfolio cá nhân của Trần Tuấn Anh, sinh viên ngành Trí tuệ nhân tạo tại Đại học Thăng Long.
+Portfolio cá nhân của Trần Tuấn Anh, Junior AI Engineer tập trung vào Voice AI, TTS fine-tuning, voice cloning, audio data pipelines, LLM integration và triển khai mô hình trên hạ tầng GPU.
 
-Website giới thiệu các dự án cá nhân liên quan đến AI, RAG, Graph Neural Network, Computer Vision, backend engineering và triển khai hệ thống. Mục tiêu của portfolio là trình bày rõ năng lực xây dựng sản phẩm từ ý tưởng kỹ thuật đến giao diện hoàn chỉnh có thể triển khai trên GitHub Pages.
+Website được viết bằng HTML/CSS thuần và deploy qua GitHub Pages.
 
 ## Thông tin liên hệ
 
 - Email: [anhtank47@gmail.com](mailto:anhtank47@gmail.com)
+- Phone: +84 961 695 448
 - GitHub: [github.com/Trananh04](https://github.com/Trananh04)
+- GitHub AI projects: [github.com/nt204](https://github.com/nt204)
 - Website: [Trananh04.github.io](https://Trananh04.github.io)
+
+## Kinh nghiệm
+
+### AI Engineer, Mekong Holding
+
+On-site, Hanoi · Aug 2025 - Present
+
+- Fine-tune multilingual Text-to-Speech models for advertising content in Vietnamese, Thai, Indonesian and other Southeast Asian languages.
+- Build audio data pipelines for collection, cleaning, augmentation and dataset versioning.
+- Deploy Voice AI demos on GPU servers with Gradio interfaces.
+- Manage training and inference environments using Linux CLI, Docker and GPU-based workflows.
 
 ## Dự án nổi bật
 
-### Drug Repositioning with GNN
+### OmniVoice - End-to-End Voice Cloning & TTS System
 
-Dự án sử dụng Graph Neural Network cho bài toán tái định vị thuốc. Dữ liệu được biểu diễn dưới dạng đồ thị dị thể gồm thuốc, bệnh và các quan hệ như độ tương đồng, liên kết điều trị hoặc liên kết sinh học. Mục tiêu là học biểu diễn trên đồ thị để dự đoán những cặp thuốc - bệnh tiềm năng, hỗ trợ bước sàng lọc ban đầu trong nghiên cứu y sinh.
+Demo: <http://76.13.179.76:7860/>
 
-Điểm chính:
+Hệ thống Voice AI end-to-end cho voice cloning và Text-to-Speech, bao gồm audio preprocessing, inference workflow và Gradio demo cho người dùng cuối.
 
-- Chuẩn bị dữ liệu dạng graph với nhiều loại node và nhiều loại quan hệ.
-- Xây dựng đặc trưng và ma trận liên kết để mô hình học được cấu trúc giữa thuốc và bệnh.
-- Tập trung vào bài toán dự đoán liên kết, giúp gợi ý các hướng nghiên cứu có khả năng tiếp tục đánh giá.
+- Triển khai mô hình trên RunPod GPU infrastructure.
+- Expose web interface để test real-time voice generation.
+- Thêm inference controls để điều chỉnh speech quality/accuracy, generation speed và speed-quality trade-off.
+- Technologies: Python, PyTorch, Gradio, RunPod, Linux, TTS, Voice Cloning.
 
-### RAG Chatbot Django FAISS Gemini
+### VoxCPM Fine-Tuning - Vietnamese Voice Cloning
 
-Hệ thống chatbot hỏi đáp tài liệu theo kiến trúc Retrieval-Augmented Generation. Django được dùng làm backend, FAISS đảm nhiệm tìm kiếm vector, còn Gemini tạo câu trả lời dựa trên phần ngữ cảnh đã truy xuất. Dự án hướng tới việc xây dựng chatbot có thể trả lời theo nguồn dữ liệu riêng thay vì chỉ dựa vào kiến thức tổng quát của mô hình.
+GitHub: <https://github.com/nt204/voxcpm_ft>
 
-Điểm chính:
+Fine-tune VoxCPM-1.5-VN với LoRA trên Kaggle GPU để hỗ trợ Vietnamese voice cloning có emotional styles.
 
-- Thiết kế luồng nạp tài liệu, chia đoạn, embedding và lưu chỉ mục vector.
-- Tìm kiếm các đoạn liên quan bằng semantic search trước khi tạo câu trả lời.
-- Giảm rủi ro trả lời sai ngữ cảnh bằng cách ưu tiên dữ liệu truy xuất được từ tài liệu.
+- Tối ưu quy trình fine-tuning bằng LoRA để giảm chi phí huấn luyện.
+- Cấu hình `cfg_value` và `inference_timesteps` để điều chỉnh speech quality và generation behavior.
+- Technologies: Python, PyTorch, LoRA fine-tuning, Hugging Face, Kaggle GPU.
 
-### Video Generation Pipeline
+### mktask - AI-Powered Project Management Platform
 
-Pipeline tự động hóa quy trình tạo video AI từ prompt, keyframe và remote API. Dự án tập trung vào cách tổ chức đầu vào, điều phối trạng thái xử lý và chuẩn hóa output để quá trình tạo video có thể lặp lại, thử nghiệm và mở rộng dễ hơn.
+GitHub: <https://github.com/Trananh04/mktask>
 
-Điểm chính:
+Nền tảng quản lý dự án open-source tích hợp AI cho natural-language task operations và automated project planning.
 
-- Quản lý prompt, keyframe và các bước xử lý trong một luồng thống nhất.
-- Kết nối remote API để tự động hóa các tác vụ tạo nội dung.
-- Hỗ trợ thử nghiệm nhiều biến thể prompt và tái tạo kết quả khi cần chỉnh sửa.
+- Xây dựng AI Project Planner để sinh draft project structures, tasks, estimates và sprints từ text requirements.
+- Tích hợp OpenAI, Anthropic, Gemini, Ollama và OpenRouter.
+- Technologies: TypeScript, Next.js, NestJS, PostgreSQL, Redis, Prisma, Docker.
 
-### Postiz Self-hosting & Social Media Automation
+### Age & Gender Prediction - Transfer Learning with CNNs
 
-Dự án triển khai Postiz theo mô hình self-hosting để quản lý và tự động hóa đăng bài mạng xã hội. Trọng tâm là cấu hình Docker, kết nối service, quản lý biến môi trường và chuẩn bị hệ thống có thể vận hành ổn định.
+GitHub: <https://github.com/nt204/age-gender-prediction>
 
-Điểm chính:
+Dự án multi-task learning trên UTKFace cho age regression và gender classification.
 
-- Sử dụng Docker để triển khai service và quản lý network.
-- Cấu hình môi trường để hệ thống hoạt động trong điều kiện thực tế.
-- Xây dựng quy trình đăng bài tập trung cho nhiều kênh mạng xã hội.
+- Đánh giá ResNet50, VGG16 và EfficientNetB0 trên ảnh khuôn mặt 224 x 224.
+- Đạt 94.14% gender accuracy và 9.05 age MAE với ResNet50.
+- Technologies: Python, TensorFlow/Keras, Transfer Learning, Jupyter Notebook.
 
-### Mekong TH Holding Landing Page
+## Công nghệ chính
 
-Landing page giới thiệu doanh nghiệp Mekong TH Holding. Dự án tập trung vào giao diện rõ ràng, bố cục dễ đọc, hình ảnh thương hiệu và trải nghiệm responsive để website hiển thị tốt trên desktop lẫn mobile.
-
-Điểm chính:
-
-- Tổ chức nội dung thành các khối giới thiệu, hình ảnh và lời kêu gọi hành động.
-- Tối ưu bố cục để người dùng nắm được thông tin doanh nghiệp nhanh chóng.
-- Triển khai website production tại [mekongthholding.com](https://www.mekongthholding.com/).
-
-## Công nghệ
-
-- HTML, CSS
-- GitHub Pages
-- AI / ML: RAG, GNN, FAISS, Gemini API, Computer Vision
-- Backend / Deploy: Django, REST API, Docker, self-hosting
+- Programming: Python, TypeScript, SQL, Bash/Shell
+- Machine Learning: PyTorch, TensorFlow/Keras, scikit-learn, Transfer Learning, LoRA fine-tuning, Hugging Face Transformers
+- Voice AI / NLP: TTS systems, voice cloning, audio data pipelines, tokenization, LLM integration
+- MLOps / Deployment: Docker, Docker Compose, Gradio, RunPod, Linux CLI, GPU server management, REST API model serving
+- Backend / Infrastructure: NestJS, PostgreSQL, Redis, Prisma ORM, Swagger
