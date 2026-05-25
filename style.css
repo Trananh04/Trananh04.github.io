@@ -208,7 +208,6 @@ a {
 
 .hero-panel {
   display: grid;
-  gap: 16px;
 }
 
 .hero-panel img {
@@ -218,32 +217,6 @@ a {
   border: 1px solid rgba(17, 22, 21, 0.1);
   border-radius: 8px;
   box-shadow: var(--shadow);
-}
-
-.profile-card {
-  padding: 22px;
-  color: #fff;
-  background: var(--surface-strong);
-  border-radius: 8px;
-}
-
-.profile-card span {
-  display: block;
-  color: #a8c9bf;
-  font-size: 13px;
-  font-weight: 800;
-}
-
-.profile-card strong {
-  display: block;
-  margin-top: 8px;
-  font-size: 24px;
-  line-height: 1.15;
-}
-
-.profile-card p {
-  margin: 12px 0 0;
-  color: #d7dfdc;
 }
 
 .metrics {
