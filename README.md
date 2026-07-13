@@ -16,4 +16,8 @@ npm test
 npm run build
 ```
 
-The `main` branch deploys automatically to GitHub Pages through GitHub Actions.
+Publish the production build to the `gh-pages` branch with:
+
+```powershell
+npm run deploy
+```
